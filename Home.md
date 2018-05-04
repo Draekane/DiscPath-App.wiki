@@ -21,5 +21,6 @@ A big thanks to:
 
 ## Future Features
 * Multiple Bags - The ability to create in memory, export, and import multiple bags, allowing you to make up more than one setup (a Windy day setup, forest setup, etc...), and switch between them easily.
+* Custom Disc Notes - Allowing at least minimal disc notes so that a user can add if a certain disc has a specific stamp or color, etc... to make them easier to identify.
 * Weight Adjustment - The ability to set a given weight (or at least rough range) for a disc to affect the flight path of the disc (so you can see how that air plastic might fly vs. a max weight of the same mold).
 * Wind Adjustments - The ability to set a wind direction and speed and see how that affects the flight path of the disc (if you are playing in a head wind, vs. a tail wind, vs. a side wind...).
