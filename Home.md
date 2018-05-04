@@ -12,10 +12,10 @@ A big thanks to:
 * Set Throwing style of Right Hand Backhand / Left hand Forehand or Left Hand Backhand / Right Hand Forehand to affect the flight path of the discs.
 * Set the power (vs. the disc's speed rating) of the throw to affect the flight path of the discs.
 * Change display options on the flight map
-* * Spread - Show or hide the disc spread, based on throwing the disc at different powers, where it would most likely land.
-* * Paths Per Disc - Adjust how many paths are drawn for each disc.  If All are shown, the highlighted path represents the current power value.
-* * Labels - Show or Hide the Disc Name and Range labels applied to the landing points.
-* * Circle (10m/15m) - Show or hide the colored outline of 10m radius from possible landing and 15m radius from possible landing.
+  * Spread - Show or hide the disc spread, based on throwing the disc at different powers, where it would most likely land.
+  * Paths Per Disc - Adjust how many paths are drawn for each disc.  If All are shown, the highlighted path represents the current power value.
+  * Labels - Show or Hide the Disc Name and Range labels applied to the landing points.
+  * Circle (10m/15m) - Show or hide the colored outline of 10m radius from possible landing and 15m radius from possible landing.
 * Export your settings to a JSON file of your bag to save one or multiple possible bags for later analysis.
 * Import saved bags in the same JSON file format to reload a previously exported bag for continued analysis.
 
