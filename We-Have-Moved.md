@@ -1,0 +1,1 @@
+For current documentation, please visit [Discpath.Info Documentation](https://discpath.readme.io/)
